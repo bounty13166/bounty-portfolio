@@ -24,6 +24,26 @@ I'm Noureldin, a software engineering student at the Egyptian Chinese University
   <img src="gallery/mobile.jpg" alt="Frost on a phone with the skill blocks arranged in two rows" width="38%">
 </p>
 
+## Explore the details
+
+<details>
+<summary>Switch from Meadow to Mesa</summary>
+
+The controls stay in place as the landscape changes. Pick **Mesa** in [My world](https://bounty-noureldin.pages.dev/#world) and try switching back before the image finishes loading.
+
+![The Mesa scene with the same five skill folders](gallery/mesa.jpg)
+
+</details>
+
+<details>
+<summary>Beyond software engineering</summary>
+
+I peaked at Radiant #433 in VALORANT and I'm working toward a spot on an esports team. I kept that part of my story in the footer so the projects stay front and center.
+
+![The portfolio footer with the VALORANT rank](gallery/footer.jpg)
+
+</details>
+
 ## Run a small example
 
 [Last click wins](example/main.tsx) is a standalone React and TypeScript demo of the selection problem. It uses colors and predictable delays so you can reproduce the race without changing your network settings.
